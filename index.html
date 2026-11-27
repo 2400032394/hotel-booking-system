@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Room Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Hotel Room Booking System</h1>
+      <p>Find and book your perfect room</p>
+    </header>
+
+    <main>
+      <section class="booking">
+        <h2>Search Rooms</h2>
+
+        <label>Check-in Date:</label>
+        <input type="date" id="checkin" />
+
+        <label>Check-out Date:</label>
+        <input type="date" id="checkout" />
+
+        <label>Number of Guests:</label>
+        <input type="number" id="guests" min="1" value="1" />
+
+        <button onclick="searchRooms()">Search Rooms</button>
+      </section>
+
+      <section>
+        <h2>Available Rooms</h2>
+        <div id="rooms"></div>
+      </section>
+
+      <section class="booking">
+        <h2>Guest Details</h2>
+        <input type="text" id="guestName" placeholder="Guest Name" />
+        <input type="email" id="guestEmail" placeholder="Email Address" />
+        <button onclick="registerGuest()">Register Guest</button>
+        <p id="message"></p>
+      </section>
+
+      <section class="booking">
+        <h2>Check-in / Check-out</h2>
+        <button onclick="checkIn()">Check In</button>
+        <button onclick="checkOut()">Check Out & Generate Bill</button>
+        <p id="billing"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hotel Room Booking System | GitFlow Practical</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

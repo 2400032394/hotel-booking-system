@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  margin: 0;
+  color: #333;
+}
+
+header {
+  background: #17365d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+main {
+  width: 80%;
+  max-width: 800px;
+  margin: 25px auto;
+}
+
+.booking,
+#rooms {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+input {
+  display: block;
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0 15px;
+}
+
+button {
+  background: #17365d;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #286090;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+}
